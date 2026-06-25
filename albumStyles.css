@@ -1,0 +1,171 @@
+div {
+    min-width: 0;
+}
+
+#buton-inapoi {
+    cursor: pointer;
+    margin-left: 2rem;
+    fill: #5f6368;
+    transition: fill 0.1s ease-in-out;
+}
+
+#buton-inapoi:hover {
+    fill: #000000;
+}
+
+.continut-album {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+#informatii-album {
+    flex: 0.5;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 1.5rem 1rem;
+    row-gap: 0.2rem;
+    position: sticky;
+    top: 5rem;
+    max-width: 30rem;
+}
+
+#album-cover {
+    object-fit: cover;
+    aspect-ratio: 1/1;
+    width: 100%;
+    max-width: 20rem;
+    border-radius: 1vw;
+    margin-bottom: 1rem;
+}
+
+#album-titlu {
+    font-weight: 800;
+    font-size: 2em;
+    text-align: center;
+    max-width: 100%;
+    overflow-wrap: break-word;
+}
+
+#album-titlu:focus,
+#album-artist:focus {
+    outline: none;
+    text-decoration: underline dotted;
+}
+
+#album-artist,
+#melodii-info {
+    font-size: 1em;
+    font-weight: 500;
+    justify-content: center;
+    text-wrap: nowrap;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    max-width: 100%;
+    text-align: center;
+}
+
+#melodii-info {
+    margin-bottom: 0.5rem;
+}
+
+#play-button {
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+#play-button:hover {
+    fill: #616161;
+    transform: scale(1.1);
+}
+
+#melodii {
+    flex: 1.5;
+    display: flex;
+    flex-direction: column;
+    vertical-align: middle;
+    padding: 1.5rem 1rem;
+    max-width: 60rem;
+    min-width: 0;
+    row-gap: 0.5rem;
+}
+
+.melodie {
+    display: flex;
+    flex-direction: row;
+    padding: 0.7rem 0.7rem;
+    column-gap: 0.5rem;
+    align-items: center;
+    min-width: 0;
+    border-radius: 0.3vw;
+    transition: background-color 0.2s;
+    cursor: grab;
+    position: relative;
+}
+
+.melodie:active {
+    cursor: grabbing;
+}
+
+.melodie.dragging {
+    opacity: 0.5;
+    background-color: rgb(206, 206, 206);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    z-index: 10;
+}
+
+.melodie:hover {
+    background-color: rgb(206, 206, 206);
+}
+
+.nr-melodie,
+.timp-melodie {
+    color: rgb(94, 94, 94);
+    font-size: 1em;
+}
+
+.titlu-melodie-container {
+    flex: 1;
+    min-width: 5rem;
+    display: flex;
+    align-items: center;
+}
+
+.titlu-melodie {
+    font-size: 1em;
+    font-weight: 500;
+    cursor: text;
+}
+
+.titlu-melodie:focus {
+    outline: none;
+    text-decoration: underline dotted;
+}
+
+.buton-play {
+    display: none;
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+}
+
+.melodie-optiuni {
+    height: 1.2rem;
+    transform: rotate(90deg);
+    display: none;
+    cursor: pointer;
+}
+
+.melodie:hover .nr-melodie,
+.melodie:hover .timp-melodie {
+    display: none;
+}
+
+.melodie:hover .buton-play,
+.melodie:hover .melodie-optiuni {
+    display: flex;
+    align-items: center;
+}

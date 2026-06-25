@@ -1,0 +1,25 @@
+# === Secrets — NEVER commit these ===
+.env
+
+# === PHP dependencies ===
+/vendor/
+composer.phar
+
+# === Node.js dependencies ===
+/node_modules/
+
+# === OS junk ===
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# === Editor/IDE files ===
+.vscode/
+.idea/
+*.suo
+*.user
+
+# === Logs & temp files ===
+*.log
+*.tmp
+*.cache

@@ -1,0 +1,68 @@
+#dialog-setari {
+    border: none;
+    border-radius: 0.5vw;
+    padding-bottom: 3rem;
+}
+
+.setari-continut {
+    display: flex;
+    flex-direction: column;
+    row-gap: 0.5rem;
+}
+
+.username-label {
+    padding-bottom: 2px;
+}
+
+#username {
+    border: 0;
+    font-size: 1rem;
+    padding: 0;
+    vertical-align: bottom;
+}
+
+#username:focus {
+    text-decoration: underline dashed;
+    outline: none;
+}
+
+#aplica-username, #inchide-setari {
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.2s ease-in-out;
+}
+
+#inchide-setari {
+    position: absolute;
+    right: 1rem;
+    bottom: 1rem;
+    background-color: black;
+    color: white;
+    padding: 0.3rem 0.6rem;
+    border-radius: 0.9rem;
+}
+
+#inchide-setari:hover {
+    background-color: rgb(58, 58, 58);
+}
+
+#aplica-username {
+    padding: 10px 20px;
+    border-radius: 20px;
+}
+
+#aplica-username:hover {
+    background-color: rgb(202, 202, 202);
+}
+
+#aplica-username:active, #inchide-setari:active {
+    transform: scale(0.9);
+}
+
+.schimbare-username {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    column-gap: 1rem;
+}

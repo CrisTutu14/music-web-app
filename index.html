@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Music App</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="grid.css">
+    <link rel="stylesheet" href="albumStyles.css">
+    <link rel="stylesheet" href="musicPlayer.css">
+    <link rel="stylesheet" href="settings.css">
+    <link rel="stylesheet" href="toast.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+    <div id="home-view">
+        <div class="bara-top">
+            <div class="profil-info-div">
+                <img id="profile-pic" alt="Profile" referrerpolicy="no-referrer">
+                <span id="profile-name"></span>
+                <div id="edit-name-btn">
+                    <svg width="28" height="28" fill="currentColor" viewBox="0 0 16 16">
+                        <path
+                            d="M9.405 1.05c-.413-1.4-2.397-1.4-2.81 0l-.1.34a1.464 1.464 0 0 1-2.105.872l-.31-.17c-1.283-.698-2.686.705-1.987 1.987l.169.311c.446.82.023 1.841-.872 2.105l-.34.1c-1.4.413-1.4 2.397 0 2.81l.34.1a1.464 1.464 0 0 1 .872 2.105l-.17.31c-.698 1.283.705 2.686 1.987 1.987l.311-.169a1.464 1.464 0 0 1 2.105.872l.1.34c.413 1.4 2.397 1.4 2.81 0l.1-.34a1.464 1.464 0 0 1 2.105-.872l.31.17c1.283.698 2.686-.705 1.987-1.987l-.169-.311a1.464 1.464 0 0 1 .872-2.105l.34-.1c1.4-.413 1.4-2.397 0-2.81l-.34-.1a1.464 1.464 0 0 1-.872-2.105l.17-.31c.698-1.283-.705-2.686-1.987-1.987l-.311.169a1.464 1.464 0 0 1-2.105-.872zM8 10.93a2.929 2.929 0 1 1 0-5.86 2.929 2.929 0 0 1 0 5.858z" />
+                    </svg>
+                </div>
+            </div>
+            <div class="google-login-div">
+                <button id="google-login" class="login">Sign in with Google</button>
+                <button id="google-logout" class="logout">Sign out</button>
+            </div>
+        </div>
+
+        <div id="div-sortare">
+            <svg height="28" width="28" viewBox="0 0 16 16">
+                <path
+                    d="M6 10.5a.5.5 0 0 1 .5-.5h3a.5.5 0 0 1 0 1h-3a.5.5 0 0 1-.5-.5m-2-3a.5.5 0 0 1 .5-.5h7a.5.5 0 0 1 0 1h-7a.5.5 0 0 1-.5-.5m-2-3a.5.5 0 0 1 .5-.5h11a.5.5 0 0 1 0 1h-11a.5.5 0 0 1-.5-.5" />
+            </svg>
+            <select name="sort-btn" id="buton-sortare">
+                <option value="date-asc" default>Oldest</option>
+                <option value="date-desc">Newest</option>
+                <option value="name-asc">Name (A-Z)</option>
+                <option value="name-desc">Name (Z-A)</option>
+            </select>
+        </div>
+
+        <div id="grid-albume">
+        </div>
+
+        <button class='adauga-buton' id="adauga"><span>+</span></button>
+        <dialog id="upload-album" class="upload">
+            <form id="forum-album">
+                <div class="nume-div">
+                    <label for="titlu-album">Album Title: </label>
+                    <input type="text" id="titlu-album" name="titlu-album" required>
+                </div>
+                <div class="artist-div">
+                    <label for="artist-album">Artist: </label>
+                    <input type="text" id="artist-album" name="artist-album" required>
+                </div>
+                <div class="fisier-div">
+                    <input type="file" id="cover-album" name="cover-album" accept="image/*">
+                </div>
+                <div class="submit-div">
+                    <button id="submit-album-btn" type="button">Submit</button>
+                </div>
+            </form>
+        </dialog>
+        <dialog id="dialog-setari">
+            <div class="setari-continut">
+                <div class="schimbare-username">
+                    <label for="username" class="username-label">Username:</label>
+                    <input type="text" id="username" spellcheck="false">
+                    <button id="aplica-username">Apply</button>
+                </div>
+                <div class="link-report">
+                    <a href="forumSupport.html" target="_blank">Report a bug</a>
+                </div>
+            </div>
+            <button id="inchide-setari">
+                close
+            </button>
+        </dialog>
+    </div>
+
+    <div id="album-view" style="display: none;">
+        <div class="bara-top">
+            <svg id="buton-inapoi" width="24" height="24" viewBox="0 0 10 14"
+                style="cursor: pointer; margin-left: 2rem;">
+                <path
+                    d="M0.900879 6.71191C0.908203 6.46289 0.996094 6.25049 1.19385 6.06006L6.90674 0.47168C7.06055 0.310547 7.26562 0.22998 7.5 0.22998C7.97607 0.22998 8.34961 0.596191 8.34961 1.07227C8.34961 1.30664 8.25439 1.51904 8.09326 1.6875L2.94434 6.71191L8.09326 11.7363C8.25439 11.8975 8.34961 12.1099 8.34961 12.3442C8.34961 12.8276 7.97607 13.1938 7.5 13.1938C7.26562 13.1938 7.06055 13.1133 6.90674 12.9521L1.19385 7.36377C0.996094 7.17334 0.900879 6.96094 0.900879 6.71191Z">
+                </path>
+            </svg>
+        </div>
+        <div class="continut-album">
+            <div id="informatii-album">
+            </div>
+            <div id="melodii">
+            </div>
+        </div>
+        <div class="adauga-buton" id="adauga-muzica"><span>+</span></div>
+        <dialog id="upload-muzica" class="upload">
+            <form id="forum-muzica">
+                <div class="fisier-div">
+                    <input type="file" id="muzica" name="muzica" accept="audio/*" multiple>
+                </div>
+                <div class="submit-div">
+                    <button id="submit-music-btn" type="button">Submit</button>
+                </div>
+            </form>
+        </dialog>
+    </div>
+
+    <div id="music-player" style="display: none;">
+        <div class="info-melodie">
+            <img src="" id="poza-album">
+            <div class="info-text">
+                <div id="denumire-melodie"></div>
+                <div id="album-artist-melodie"></div>
+            </div>
+        </div>
+        <div class="progres-melodie">
+            <input type="range" id="bara-progres" value="0" min="0">
+            <div class="timp-progres">
+                <span id="timp-curent"></span> /
+                <span id="lungime-melodie"></span>
+            </div>
+        </div>
+        <div class="controale-player">
+            <div class="controale-volum">
+                <div id="iconita-volum">
+                    <svg height="24" viewBox="0 0 24 24" width="24" fill="currentColor">
+                        <path
+                            d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02z">
+                        </path>
+                    </svg>
+                </div>
+                <input type="range" id="input-volum" min="0" max="100" value="50">
+            </div>
+            <button id="melodie-precedenta">
+                <svg height="20" viewBox="0 0 24 24" width="20" style="fill: white">
+                    <path
+                        d="M4 4a1 1 0 00-1 1v14a1 1 0 102 0V5a1 1 0 00-1-1Zm14.955.23L6 12.003l12.955 7.772A1.35 1.35 0 0021 18.617V5.387a1.35 1.35 0 00-2.045-1.157Z">
+                    </path>
+                </svg>
+            </button>
+            <button id="pauza">
+            </button>
+            <button id="melodie-urmatoare">
+                <svg height="20" viewBox="0 0 24 24" width="20" style="fill: white">
+                    <path
+                        d="M20 20a1 1 0 001-1V5a1 1 0 00-2 0v14a1 1 0 001 1Zm-14.955-.226L18 12 5.045 4.228A1.35 1.35 0 003 5.386v13.23a1.35 1.35 0 002.045 1.158Z">
+                    </path>
+                </svg>
+            </button>
+            <button id="arata-queue">
+                <svg height="24" viewBox="0 0 24 24" width="24" fill="currentColor">
+                    <path
+                        d="M15 6H3v2h12V6zm0 4H3v2h12v-2zM3 16h8v-2H3v2zM17 6v8.18c-.31-.11-.65-.18-1-.18-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3V8h3V6h-5z">
+                    </path>
+                </svg>
+            </button>
+            <button id="inchide-player">
+                <svg height="24" viewBox="0 0 24 24" width="24" fill="currentColor">
+                    <path
+                        d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z">
+                    </path>
+                </svg>
+            </button>
+        </div>
+        <div id="queue-container">
+            <div id="queue-list"></div>
+        </div>
+    </div>
+    
+    <div class="toast-overlay" id="toast-overlay">
+    </div>
+
+    <script src="album.js" type="module"></script>
+    <script src="player.js" type="module"></script>
+    <script src="main.js" type="module"></script>
+    <script src="authentication.js" type="module"></script>
+    <script src="script.js" type="module"></script>
+    <script src="toast.js" type="module"></script>
+</body>
+
+</html>

@@ -1,0 +1,95 @@
+* {
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+}
+
+.forum-container {
+    display: block;
+    width: 50vw;
+    max-width: 60rem;
+    min-width: 30rem;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    border: black 1px solid;
+}
+
+.support-forum {
+    padding: 2rem 5rem;
+    display: flex;
+    flex-direction: column;
+    row-gap: 1rem;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    flex-wrap: wrap;
+}
+
+.support-forum * {
+    width: 100%;
+    font-size: 1rem;
+    padding: 0.5rem;
+}
+
+.support-forum > span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 900;
+    font-size: 1.3rem;
+    margin-bottom: 2rem;
+}
+
+.support-forum button {
+    width: auto;
+    padding: 0.5rem 1rem;
+    border: none;
+    background-color: black;
+    color: white;
+    border-radius: 2rem;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.support-forum button:hover {
+    opacity: 0.7;
+    transform: scale(0.9);
+}
+
+.support-forum button:active {
+    opacity: 0.3;
+    transition: none;
+}
+
+.support-forum input,
+.support-forum select {
+    height: 2.5rem;
+}
+
+.support-forum textarea {
+    height: auto;
+    min-height: 10rem;
+    resize: vertical;
+}
+
+.file-upload-container {
+    display: flex;
+    padding: 0;
+}
+
+#image-upload {
+    display: none;
+}
+
+.upload-button {
+    background-color: rgb(212, 212, 212);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    width: 5rem;
+    height: 2.3rem;
+    border-radius: 0.44rem;
+}

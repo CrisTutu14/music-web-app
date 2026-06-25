@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="stylesheet" href="forum.css">
+    <title>Contact</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+    <div class="forum-container">
+        <form class="support-forum" action="http://localhost/ProiectTW/mail_handler.php" method="post" enctype="multipart/form-data">
+            <span>Tell us more about your issues!</span>
+            <input type="text" id="customer-name" name="customer-name" required placeholder="Enter your name">
+            <input type="email" name="customer-email" id="customer-email" required placeholder="Enter your email">
+            <select name="customer-platform" id="customer-platform" required>
+                <option value="" selected disabled>Select your platform</option>
+                <option value="desktop">Desktop</option>
+                <option value="mobile">Mobile</option>
+            </select>
+            <select name="operating-system-mobile" id="operating-system-mobile" style="display: none;" required>
+                <option value="" selected disabled>Select your operating system</option>
+                <option value="android">Android</option>
+                <option value="ios">IOS</option>
+            </select>
+            <select name="operating-system-desktop" id="operating-system-desktop" style="display: none;" required>
+                <option value="" selected disabled>Select your operating system</option>
+                <option value="windows">Windows</option>
+                <option value="ios">IOS</option>
+                <option value="macos">macOS</option>
+            </select>
+            <select name="browser" id="browser" required>
+                <option value="" selected disabled>Select your browser</option>
+                <option value="chrome">Google Chrome</option>
+                <option value="edge">Microsoft Edge</option>
+                <option value="firefox">Mozilla Firefox</option>
+                <option value="brave">Brave Browser</option>
+                <option value="other">Other</option>
+            </select>
+            <input type="text" id="other-browser" name="other-browser" placeholder="Other browser" style="display: none;" required>
+            <textarea name="bug-desc" id="bug-description" placeholder="Describe your issue" required></textarea>
+            <div class="file-upload-container">
+                <input type="file" accept="image/*" name="attachments[]" id="image-upload" multiple>
+                <label class="upload-button" for="image-upload">Upload</label>
+                <span id="upload-desc">Upload images relevant to your problem (optional)</span>
+            </div>
+            <button type="submit">Send</button>
+        </form>
+    </div>
+    <script src="forumLogic.js"></script>
+</body>
+
+</html>
